@@ -1,0 +1,98 @@
+OGL.mm:277:62: warning: 'NSOpenGLCPSwapInterval' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  277 |   [[self openGLContext] setValues:&swapInterval forParameter:NSOpenGLCPSwapInterval];
+      |                                                              ^~~~~~~~~~~~~~~~~~~~~~
+      |                                                              NSOpenGLContextParameterSwapInterval
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h:258:39: note: 'NSOpenGLCPSwapInterval' has been explicitly marked deprecated here
+  258 | static const NSOpenGLContextParameter NSOpenGLCPSwapInterval API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSwapInterval", macos(10.5,10.14)) = NSOpenGLContextParameterSwapInterval;
+      |                                       ^
+OGL.mm:281:3: warning: 'CVDisplayLinkCreateWithActiveCGDisplays' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  281 |   CVDisplayLinkCreateWithActiveCGDisplays(&displayLink);
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:99:20: note: 'CVDisplayLinkCreateWithActiveCGDisplays' has been explicitly marked deprecated here
+   99 | CV_EXPORT CVReturn CVDisplayLinkCreateWithActiveCGDisplays(
+      |                    ^
+OGL.mm:282:3: warning: 'CVDisplayLinkSetOutputCallback' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  282 |   CVDisplayLinkSetOutputCallback(displayLink, &myDisplayLinkCallback, self);
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:143:20: note: 'CVDisplayLinkSetOutputCallback' has been explicitly marked deprecated here
+  143 | CV_EXPORT CVReturn CVDisplayLinkSetOutputCallback( CVDisplayLinkRef CV_NONNULL displayLink, CVDisplayLinkOutputCallback CV_NULLABLE callback, void * CV_NULLABLE userInfo );
+      |                    ^
+OGL.mm:285:3: warning: 'CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  285 |   CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext(displayLink, cglContext, cglPixelFormat);
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:121:20: note: 'CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext' has been explicitly marked deprecated here
+  121 | CV_EXPORT CVReturn CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext(
+      |                    ^
+OGL.mm:286:3: warning: 'CVDisplayLinkStart' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  286 |   CVDisplayLinkStart(displayLink);
+      |   ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:164:20: note: 'CVDisplayLinkStart' has been explicitly marked deprecated here
+  164 | CV_EXPORT CVReturn CVDisplayLinkStart( CVDisplayLinkRef CV_NONNULL displayLink );
+      |                    ^
+OGL.mm:633:19: error: no viable conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'vmath::vec4' (aka 'Tvec4<float>')
+  633 |       vmath::vec4 light1FinalPos = rotationMatrixLight * light1InitialPos; // Win32 did light1InitialPos * rotationMatrixLight but mathematically we use mat * vec in vmath
+      |                   ^                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const Tvec4<float> &' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'Tvec4<float> &&' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:323:12: note: candidate constructor not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const base &' (aka 'const vecN<float, 4> &') for 1st argument
+  323 |     inline Tvec4(const base& v) : base(v) {}
+      |            ^     ~~~~~~~~~~~~~
+./vmath.h:842:12: note: candidate function
+  842 |     inline operator T*() { return &data[0][0]; }
+      |            ^
+./vmath.h:843:12: note: candidate function
+  843 |     inline operator const T*() const { return &data[0][0]; }
+      |            ^
+OGL.mm:641:19: error: no viable conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'vmath::vec4' (aka 'Tvec4<float>')
+  641 |       vmath::vec4 light1FinalPos = rotationMatrixLight * light1InitialPos;
+      |                   ^                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const Tvec4<float> &' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'Tvec4<float> &&' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:323:12: note: candidate constructor not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const base &' (aka 'const vecN<float, 4> &') for 1st argument
+  323 |     inline Tvec4(const base& v) : base(v) {}
+      |            ^     ~~~~~~~~~~~~~
+./vmath.h:842:12: note: candidate function
+  842 |     inline operator T*() { return &data[0][0]; }
+      |            ^
+./vmath.h:843:12: note: candidate function
+  843 |     inline operator const T*() const { return &data[0][0]; }
+      |            ^
+OGL.mm:649:19: error: no viable conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'vmath::vec4' (aka 'Tvec4<float>')
+  649 |       vmath::vec4 light1FinalPos = rotationMatrixLight * light1InitialPos;
+      |                   ^                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const Tvec4<float> &' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:314:7: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'Tvec4<float> &&' for 1st argument
+  314 | class Tvec4 : public vecN<T,4>
+      |       ^~~~~
+./vmath.h:323:12: note: candidate constructor not viable: no known conversion from 'my_type' (aka 'matNM<float, 4, 4>') to 'const base &' (aka 'const vecN<float, 4> &') for 1st argument
+  323 |     inline Tvec4(const base& v) : base(v) {}
+      |            ^     ~~~~~~~~~~~~~
+./vmath.h:842:12: note: candidate function
+  842 |     inline operator T*() { return &data[0][0]; }
+      |            ^
+./vmath.h:843:12: note: candidate function
+  843 |     inline operator const T*() const { return &data[0][0]; }
+      |            ^
+OGL.mm:741:5: warning: 'CVDisplayLinkStop' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  741 |     CVDisplayLinkStop(displayLink);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:173:20: note: 'CVDisplayLinkStop' has been explicitly marked deprecated here
+  173 | CV_EXPORT CVReturn CVDisplayLinkStop( CVDisplayLinkRef CV_NONNULL displayLink );
+      |                    ^
+OGL.mm:742:5: warning: 'CVDisplayLinkRelease' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  742 |     CVDisplayLinkRelease(displayLink);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:249:16: note: 'CVDisplayLinkRelease' has been explicitly marked deprecated here
+  249 | CV_EXPORT void CVDisplayLinkRelease( CV_RELEASES_ARGUMENT CVDisplayLinkRef CV_NULLABLE displayLink );
+      |                ^
+7 warnings and 3 errors generated.

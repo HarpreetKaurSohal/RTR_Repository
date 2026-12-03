@@ -1,0 +1,9 @@
+Program started successfully!
+OPENGL INFORMATION
+*******************
+OpenGL Vendor : AMD
+OpenGL Renderer : AMD Radeon Graphics (radeonsi, renoir, LLVM 19.1.1, DRM 3.61, 6.11.0-26-generic)
+OpenGL Version : 4.6 (Compatibility Profile) Mesa 24.2.8-1ubuntu1~24.04.1
+*******************
+Initialization succeeded!
+Program terminated successfully!

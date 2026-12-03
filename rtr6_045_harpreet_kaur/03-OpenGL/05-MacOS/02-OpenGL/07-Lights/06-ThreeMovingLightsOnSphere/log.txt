@@ -1,0 +1,7 @@
+Program started successfully
+OpenGL Vendor:   Apple
+OpenGL Renderer: Apple M4 Pro
+OpenGL Version:  4.1 Metal - 90.5
+GLSL Version:    4.10
+Press V=PerVertex | F=PerFragment | Space=Off
+Program terminated successfully

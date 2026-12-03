@@ -1,0 +1,3 @@
+Program started successfully!
+Initialize function successfull!
+Program terminated successfully!

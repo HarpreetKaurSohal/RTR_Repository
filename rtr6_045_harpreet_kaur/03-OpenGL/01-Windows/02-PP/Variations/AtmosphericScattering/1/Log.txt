@@ -1,0 +1,11 @@
+Program started successfully!
+OPENGL INFORMATION
+*******************
+Vendor   : ATI Technologies Inc.
+Renderer : AMD Radeon(TM) Graphics
+Version  : 4.6.14761 Compatibility Profile Context 21.30.32 30.0.13032.0
+GLSL     : 4.60
+*******************
+AtmoShader id=3  uView=3 uProj=0 uSunDir=2 uSunColor=1
+Initialize successful!
+Program terminated successfully!

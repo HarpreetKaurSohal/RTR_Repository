@@ -1,0 +1,3 @@
+Program started successfully!
+Initialization succeeded!
+Program terminated successfully!

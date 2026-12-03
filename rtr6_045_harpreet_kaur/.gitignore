@@ -1,0 +1,12 @@
+.vs/
+
+build/
+app/build/
+
+.gradle/
+
+local.properties
+
+*.bin
+*.dex
+*.class

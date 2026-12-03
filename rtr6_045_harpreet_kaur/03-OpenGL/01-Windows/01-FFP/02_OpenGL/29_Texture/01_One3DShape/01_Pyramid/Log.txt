@@ -1,0 +1,9 @@
+Program started successfully!
+OPENGL INFORMATION
+*******************
+OpenGL Vendor : ATI Technologies Inc.
+OpenGL Renderer : AMD Radeon(TM) Graphics
+OpenGL Version : 4.6.14761 Compatibility Profile Context 21.30.32 30.0.13032.0
+*******************
+Initialize function successfull!
+Program terminated successfully!

@@ -1,0 +1,59 @@
+OGL.mm:8:17: error: expected namespace name
+    8 | using namespace vmath;
+      |                 ^
+OGL.mm:229:63: warning: 'NSOpenGLCPSwapInterval' is deprecated: first deprecated in macOS 10.14 [-Wdeprecated-declarations]
+  229 |     [[self openGLContext]setValues:&swapInterval forParameter:NSOpenGLCPSwapInterval];
+      |                                                               ^~~~~~~~~~~~~~~~~~~~~~
+      |                                                               NSOpenGLContextParameterSwapInterval
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h:258:39: note: 'NSOpenGLCPSwapInterval' has been explicitly marked deprecated here
+  258 | static const NSOpenGLContextParameter NSOpenGLCPSwapInterval API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSwapInterval", macos(10.5,10.14)) = NSOpenGLContextParameterSwapInterval;
+      |                                       ^
+OGL.mm:232:5: warning: 'CVDisplayLinkCreateWithActiveCGDisplays' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  232 |     CVDisplayLinkCreateWithActiveCGDisplays(&displayLink);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:99:20: note: 'CVDisplayLinkCreateWithActiveCGDisplays' has been explicitly marked deprecated here
+   99 | CV_EXPORT CVReturn CVDisplayLinkCreateWithActiveCGDisplays(
+      |                    ^
+OGL.mm:233:5: warning: 'CVDisplayLinkSetOutputCallback' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  233 |     CVDisplayLinkSetOutputCallback(displayLink, &myDisplayLinkCallback, (__bridge void *)self);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:143:20: note: 'CVDisplayLinkSetOutputCallback' has been explicitly marked deprecated here
+  143 | CV_EXPORT CVReturn CVDisplayLinkSetOutputCallback( CVDisplayLinkRef CV_NONNULL displayLink, CVDisplayLinkOutputCallback CV_NULLABLE callback, void * CV_NULLABLE userInfo );
+      |                    ^
+OGL.mm:236:5: warning: 'CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  236 |     CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext(displayLink, cglContext, cglPixelFormat);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:121:20: note: 'CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext' has been explicitly marked deprecated here
+  121 | CV_EXPORT CVReturn CVDisplayLinkSetCurrentCGDisplayFromOpenGLContext(
+      |                    ^
+OGL.mm:237:5: warning: 'CVDisplayLinkStart' is deprecated: first deprecated in macOS 15.0 - use NSView.displayLink(target:selector:), NSWindow.displayLink(target:selector:), or NSScreen.displayLink(target:selector:)  [-Wdeprecated-declarations]
+  237 |     CVDisplayLinkStart(displayLink);
+      |     ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h:164:20: note: 'CVDisplayLinkStart' has been explicitly marked deprecated here
+  164 | CV_EXPORT CVReturn CVDisplayLinkStart( CVDisplayLinkRef CV_NONNULL displayLink );
+      |                    ^
+OGL.mm:467:35: error: use of undeclared identifier 'vmath'
+  467 |     perspectiveProjectionMatrix = vmath::perspective(45.0f, 800.0f / 600.0f, 0.1f, 100.0f);
+      |                                   ^
+OGL.mm:487:35: error: use of undeclared identifier 'vmath'
+  487 |     perspectiveProjectionMatrix = vmath::perspective(45.0f, (GLfloat)width/(GLfloat)height, 0.1f, 100.0f);
+      |                                   ^
+OGL.mm:496:28: error: 'mat4' (aka 'float[16]') is not a class, namespace, or enumeration
+  496 |     mat4 modelViewMatrix = mat4::identity();
+      |                            ^
+OGL.mm:497:30: error: use of undeclared identifier 'vmath'
+  497 |     mat4 translationMatrix = vmath::translate(0.0f, 0.0f, -3.0f);
+      |                              ^
+OGL.mm:498:21: error: array type 'mat4' (aka 'float[16]') is not assignable
+  498 |     modelViewMatrix = translationMatrix;
+      |     ~~~~~~~~~~~~~~~ ^
+OGL.mm:499:66: error: invalid operands to binary expression ('mat4' (aka 'float[16]') and 'mat4')
+  499 |     mat4 modelViewProjectionMatrix = perspectiveProjectionMatrix * modelViewMatrix;
+      |                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~
+OGL.mm:570:10: error: redefinition of 'myDisplayLinkCallback'
+  570 | CVReturn myDisplayLinkCallback(CVDisplayLinkRef displayLink, const CVTimeStamp *now, const CVTimeStamp *outputTime, CVOptionFlags flagsIn, CVOptionFlags *flagsOut, void *displayLinkContext)
+      |          ^
+OGL.mm:130:10: note: previous definition is here
+  130 | CVReturn myDisplayLinkCallback(CVDisplayLinkRef displayLink, const CVTimeStamp *now, const CVTimeStamp *outputTime, CVOptionFlags flagsIn, CVOptionFlags *flagsOut, void *displayLinkContext)
+      |          ^
+5 warnings and 8 errors generated.

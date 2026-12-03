@@ -1,0 +1,15 @@
+Program started successfully!
+_HARDWARE!
+Feature Level 11.0 acquired!
+Graphics Card Name: AMD Radeon(TM) Graphics
+VRAM: 520056832 bytes
+VRAM: 1 GB
+D3DCompile() for vertex shader succeded!
+CreateVertexShader() for vertex shader succeded!
+D3DCompile() for pixel shader succeded!
+CreatePixelShader() for pixel shader succeded!
+CreateInputLayout() for vertex shader succeded!
+CreateBuffer() for vertex buffer succeded!
+CreateBuffer() for constant buffer succeded!
+Initialize function successfull!
+Program terminated successfully!

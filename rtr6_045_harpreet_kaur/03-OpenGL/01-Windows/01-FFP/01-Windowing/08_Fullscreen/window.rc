@@ -1,0 +1,3 @@
+#include "window.h"
+
+MYICON icon ekonkar.ico
