@@ -12,6 +12,8 @@ My graphics programming work from the Real-Time Rendering (RTR) course: from cre
 
 Destiny is a group project, and I contributed to parts of it, including snow and atmospheric scattering. My [study notes](DemoSourceCodes/Framebuffer_Group_OpenGL_Source_Code/SNOW_AND_SCATTERING_NOTES.md) explain how those techniques work, where they are simplified and what I would improve.
 
+Awaara is also a group project. I added its Rayleigh and Mie sky scattering and Catmull-Rom spline camera paths.
+
 <!-- TODO: add demo video links. -->
 
 ![White sphere rendered with the programmable pipeline](rtr6_045_harpreet_kaur/03-OpenGL/01-Windows/02-PP/09_WhiteSphere/WhiteSphere.png)
