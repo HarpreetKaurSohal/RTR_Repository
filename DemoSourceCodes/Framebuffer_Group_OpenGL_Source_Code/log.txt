@@ -1,0 +1,394 @@
+Program started successfully.
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Model::initialize() succeeded.
+Root node: Sketchfab_model
+
+Loading 2 meshes...
+  Mesh 0 has 43 bones
+  Mesh 0: 2334 vertices, 11556 indices, material 0
+  Mesh 1 has 19 bones
+  Mesh 1: 228 vertices, 816 indices, material 0
+Total bones: 46
+Model loaded successfully.
+
+=== Loading Textures ===
+Loading 3 embedded textures...
+Embedded texture 0 (1024x1024)
+Embedded texture 1 (1024x1024)
+Embedded texture 2 (1024x1024)
+Created default white texture
+
+Processing materials...
+
+--- Material 0: Creature ---
+  Found: $tex.file = *0
+  Using embedded texture 0
+  Fallback: embedded 1
+
+Texture loading complete: 2 materials
+Animation 0: Bray (duration:10250.00 tps:1000.00 channels:42)
+Animation 1: Idle (duration:12458.33 tps:1000.00 channels:43)
+Animation 2: Penguin swim (duration:833.33 tps:1000.00 channels:44)
+Animation 3: Preen (duration:12458.33 tps:1000.00 channels:43)
+Animation 4: Shake (duration:1791.67 tps:1000.00 channels:43)
+Animation 5: Sit1 (duration:2500.00 tps:1000.00 channels:34)
+Animation 6: Sleep (duration:8333.33 tps:1000.00 channels:43)
+Animation 7: Walk (duration:833.33 tps:1000.00 channels:43)
+Sphere data loaded:
+Number of elements: 2280
+First position: (-0.074389, -0.493844, -0.024170)
+First normal: (-0.165809, -0.985081, -0.046078)
+
+Uniform Locations:
+uViewPos = 5
+uSunPos = 3
+uModelMatrix = 1
+uViewMatrix = 4
+uProjectionMatrix = 2
+
+***************************************
+Cubemap Face Load Failed : px.png
+
+***************************************
+
+************** Load Face Failed : Cubemap : 0 *************************
+Program ended by user.
