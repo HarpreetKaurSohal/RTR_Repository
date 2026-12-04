@@ -20,9 +20,8 @@ fade. Title and credit cards are drawn on top, and background music plays the wh
 Extra libs are pulled in by `#pragma comment(lib, …)` in `OGL.cpp`: `Winmm.lib`, `glew32.lib`,
 `OpenGL32.lib`, `assimp-vc143-mt.lib`, `Sphere.lib`.
 
-> **Note:** `Build.bat` uses hard-coded paths (`C:\glew-2.1.0-win32\…` and
-> `C:\RTR_06\FramebufferGroup_FinalDemo\Template\vcpkg\…`). These are not this folder's paths,
-> so update them before you rebuild on this machine.
+> **Note:** `Build.bat` reads the `GLEW_DIR` and `VCPKG_ROOT` environment variables.
+> `vcpkg` and build output are not stored in this repository. Install Assimp with `vcpkg install assimp:x64-windows`.
 
 ---
 
@@ -66,8 +65,8 @@ Extra libs are pulled in by `#pragma comment(lib, …)` in `OGL.cpp`: `Winmm.lib
 ### Build output / tooling
 | Item | Role |
 |------|------|
-| `OGL.exe` | The pre-built demo executable. |
-| `vcpkg/` | Local vcpkg checkout (~8.7 GB). Only `vcpkg/installed/x64-windows` (Assimp headers + `.lib`) is needed to compile. Everything else is vcpkg's source, build trees, and downloads. |
+| `OGL.exe` | The demo executable, produced by `Build.bat`. Not stored in the repository. |
+| `vcpkg/` | Local vcpkg checkout, not stored in the repository. `vcpkg/installed/x64-windows` (Assimp headers and `.lib`) is needed to compile. |
 | `log.txt` | *(created at runtime)* Log file written through the global `gFILE`. |
 
 ---

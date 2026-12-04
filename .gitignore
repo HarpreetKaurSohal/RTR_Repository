@@ -1,0 +1,21 @@
+# Dependencies
+vcpkg/
+
+# Removed demo folder
+DemoSourceCodes/framebuffer_webgl/
+
+# Build output
+*.exe
+*.res
+*.o
+*.pdb
+*.ilk
+*.app/
+# Compiled MSVC objects (3D model .obj files must be added with: git add -f)
+*.obj
+
+# Editor and OS files
+.DS_Store
+.idea/
+xcuserdata/
+!rtr6_045_harpreet_kaur/03-OpenGL/01-Windows/02-PP/Variations/MeshLoadingLectures/04_MeshLoading/Suzanne.obj
